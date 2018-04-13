@@ -1,4 +1,4 @@
-When "MongoDB won't start after server crash", following steps can recover it:
+When "**MongoDB won't start after server crash**", following steps can recover it:
 
 ```
 wynn@wynn:/mnt/product/bin$ mongo
@@ -9,8 +9,8 @@ connecting to: test
 exception: connect failed
 ```
 
-```
 wynn@wynn:/mnt/product/bin$ `sudo -u mongodb mongod --repair --dbpath /var/lib/mongodb/`
+```
 [sudo] password for wynn: 
 2018-04-11T17:10:33.900+0800 
 2018-04-11T17:10:33.907+0800 warning: 32-bit servers don't have journaling enabled by default. Please use --journal if you want durability.
