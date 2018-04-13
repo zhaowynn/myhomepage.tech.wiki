@@ -1,6 +1,6 @@
-When debug program, found front-end web side was blocked/freeze. I think some problems happened in server side. 
+When debug program, found front-end web side was **blocked/freeze**. I think some problems happened in server side. 
 
-After use "`sudo pstack PID`", found two threads were waiting for same locker, maybe ##dead-lock## happened as following logs:
+After use "`sudo pstack PID`", found two threads were waiting for same locker, maybe **dead-lock** happened as following logs:
 
 ```c
 [pcmddash@badash-linux-6 pcmd]$ sudo pstack 27087
